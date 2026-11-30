@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Contech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container top-bar__inner">
+        <p class="top-bar__address">123 Builder Street, New York, NY 10001</p>
+        <div class="top-bar__social">
+          <a href="https://facebook.com" aria-label="Facebook">f</a>
+          <a href="https://x.com" aria-label="X">X</a>
+          <a href="https://instagram.com" aria-label="Instagram">Ig</a>
+          <a href="https://youtube.com" aria-label="YouTube">Yt</a>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container main-nav__inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark">C</span>
+          <span class="logo__text">Contech</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li class="has-sub">
+            <a href="about.html">Pages</a>
+            <ul class="submenu">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="pricing.html">Pricing</a></li>
+              <li><a href="testimonials.html">Testimonials</a></li>
+            </ul>
+          </li>
+          <li><a href="projects.html" class="active">Project</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="btn-icon" data-open-search aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+          <a href="contact.html" class="btn btn--primary btn--sm">Get in Touch</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    
+    <section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1600&q=80')">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Projects</p>
+        <h1>Projects</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="page-intro">Filter the portfolio, then open a project to see scope, timeline, and site photos. Each project is its own page.</p>
+        <div class="filters" role="tablist">
+          <button class="filter is-active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="commercial">Commercial</button>
+          <button class="filter" type="button" data-filter="industrial">Industrial</button>
+          <button class="filter" type="button" data-filter="residential">Residential</button>
+          <button class="filter" type="button" data-filter="infrastructure">Infrastructure</button>
+        </div>
+        <div class="project-grid">
+          
+          <a class="project-card" href="project-harbor.html" data-category="commercial">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80" alt="Harbor Point Offices" />
+            <div class="project-card__body">
+              <span class="project-card__tag">Commercial</span>
+              <h3>Harbor Point Offices</h3>
+            </div>
+          </a>
+          
+          <a class="project-card" href="project-apex.html" data-category="industrial">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80" alt="Apex Distribution Hub" />
+            <div class="project-card__body">
+              <span class="project-card__tag">Industrial</span>
+              <h3>Apex Distribution Hub</h3>
+            </div>
+          </a>
+          
+          <a class="project-card" href="project-ridge.html" data-category="residential">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80" alt="Ridge House" />
+            <div class="project-card__body">
+              <span class="project-card__tag">Residential</span>
+              <h3>Ridge House</h3>
+            </div>
+          </a>
+          
+          <a class="project-card" href="project-metro.html" data-category="infrastructure">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=1200&q=80" alt="Metro Station Works" />
+            <div class="project-card__body">
+              <span class="project-card__tag">Infrastructure</span>
+              <h3>Metro Station Works</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--footer">
+          <span class="logo__mark">C</span>
+          <span class="logo__text">Contech</span>
+        </a>
+        <p>Building the future with creative construction solutions since 1999.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>123 Builder Street, NY</li>
+          <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li><a href="mailto:hello@contech.build">hello@contech.build</a></li>
+          <li><a href="contact.html">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Contech. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="search-modal" aria-hidden="true">
+    <div class="modal__panel" role="dialog" aria-label="Search the site">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close">&times;</button>
+      <h2 style="margin:0 0 1rem;font-size:1.1rem;">Search Contech</h2>
+      <input class="search-input" id="search-input" type="search" placeholder="Try projects, pricing, safety..." />
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+  <div class="modal" id="video-modal" aria-hidden="true">
+    <div class="modal__panel" role="dialog" aria-label="Project film">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close">&times;</button>
+      <div class="video-frame" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80')">
+        <div>
+          <strong>Contech site film</strong>
+          <span>A walkthrough of how our crews plan, build, and hand over a project.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
